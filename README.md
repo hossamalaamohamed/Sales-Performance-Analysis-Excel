@@ -16,12 +16,12 @@ Six KPI cards (Revenue, Gross Profit, Profit Margin, Quantity Sold, Total Orders
 ### 2. Sales Return Dashboard
 Four KPI cards (Return Quantity, Return Rate, Return Cost, Lost Profit) with **Year**, **Category**, **Subcategory**, and **Month** slicers, plus return quantity by category and country, return cost by category, and the return quantity trend over time.
 
-![Sales Return Dashboard](screenshots/return_dashboard.png)
+![Sales Return Dashboard](Screenshot 2026-08-04 180716.png)
 
 ### 3. Customer Dashboard
 Four KPI cards (Total Customer, Active Customers, Loyal Customer, Loyal Customer Rate %) with **Year**, **Category**, **Month**, and **Country** slicers, active customers by country and category, the active-customer trend over time, and a ranked table of the Top 10 loyal customers by order count and revenue.
 
-![Customer Dashboard](screenshots/customer_dashboard.png)
+![Customer Dashboard](Screenshot 2026-08-04 180733.png)
 
 ---
 
