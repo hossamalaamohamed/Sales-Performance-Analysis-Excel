@@ -11,7 +11,7 @@ This is not a static report — it's a fully interactive Excel workbook: filter 
 ### 1. Sales Performance Dashboard
 Six KPI cards (Revenue, Gross Profit, Profit Margin, Quantity Sold, Total Orders, AOV) at a glance, with four slicers — **Year**, **Category**, **Subcategory**, and **Month** — that filter every chart below simultaneously: revenue by product category, revenue by country, total sales by subcategory, the top 10 best-selling products, and the monthly revenue trend.
 
-![Sales Performance Dashboard](screenshots/sales_dashboard.png)
+![Sales Performance Dashboard](Screenshot 2026-08-04 180655.png)
 
 ### 2. Sales Return Dashboard
 Four KPI cards (Return Quantity, Return Rate, Return Cost, Lost Profit) with **Year**, **Category**, **Subcategory**, and **Month** slicers, plus return quantity by category and country, return cost by category, and the return quantity trend over time.
